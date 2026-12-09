@@ -13,65 +13,65 @@ Both files keep the same name and are replaced every day; the history is the git
 commit per day). Free to use under [CC BY 4.0](LICENSE), with credit and a link to
 https://bulksearch.domains (see [Licence](#licence)).
 
-## 2026-12-07
+## 2026-12-08
 
-**423,951,916** registered domain names across 1,432 extensions.
-765,685 names were added, 6,119 dropped and 672,917 newly registered that day.
+**424,269,995** registered domain names across 1,432 extensions.
+729,365 names were added, 9,611 dropped and 671,420 newly registered that day.
 
 The 50 largest extensions by count (every extension is in the files):
 
 | Rank | Extension | Count | Share | Count from | Added | Dropped | Newly registered |
 |---:|---|---:|---:|---|---:|---:|---:|
-| 1 | .com | 173,010,398 | 40.81% | registered: [Verisign](https://www.verisign.com/zone-domain-counts/zone_counts.json), 2026-12-08 | 176,427 | 2,008 | 174,124 |
-| 2 | .cn | 20,768,082 | 4.90% | registered: [CNNIC 57th statistical report](https://www.cnnic.cn/n4/2026/0304/c88-11549.html), 2025-12-31 | 135,655 | 21 | 56,726 |
-| 3 | .de | 18,466,274 | 4.36% | registered: [CENTR](https://stats.centr.org/datatable/download/47?file=--.csv&format=csv&sort_column=registered&sort_direction=desc), 2026-12-01 | 5,542 | 0 | 5,542 |
-| 4 | .org | 12,737,569 | 3.00% | registered: [ICANN monthly registry report](https://www.icann.org/sites/default/files/mrr/org/org-transactions-202608-en.csv), 2026-08-31 | 10,165 | 125 | 10,022 |
-| 5 | .net | 12,726,349 | 3.00% | registered: [Verisign](https://www.verisign.com/zone-domain-counts/zone_counts.json), 2026-12-08 | 8,806 | 51 | 8,640 |
-| 6 | .xyz | 12,693,497 | 2.99% | bulksearch.domains | 168,892 | 385 | 168,836 |
-| 7 | .uk | 10,961,001 | 2.59% | registered: [CENTR](https://stats.centr.org/datatable/download/47?file=--.csv&format=csv&sort_column=registered&sort_direction=desc), 2026-12-01 | 7,025 | 2 | 6,189 |
-| 8 | .top | 7,186,031 | 1.70% | registered: [ICANN monthly registry report](https://www.icann.org/sites/default/files/mrr/top/top-transactions-202608-en.csv), 2026-08-31 | 14,592 | 120 | 14,408 |
-| 9 | .nl | 6,268,183 | 1.48% | registered: [SIDN statistics](https://stats.sidnlabs.nl/data/registration-hist.json), 2026-12-07 | 2,833 | 0 | 2,363 |
-| 10 | .ru | 6,237,489 | 1.47% | registered: [Coordination Center statistics](https://cctld.ru/), 2026-12-08 | 4,468 | 0 | 4,316 |
-| 11 | .br | 6,181,300 | 1.46% | registered: [Registro.br statistics](https://registro.br/nicstats.json), 2026-12-08 | 7,345 | 1 | 6,017 |
-| 12 | .info | 5,568,119 | 1.31% | registered: [ICANN monthly registry report](https://www.icann.org/sites/default/files/mrr/info/info-transactions-202608-en.csv), 2026-08-31 | 4,174 | 2 | 4,172 |
-| 13 | .shop | 4,955,686 | 1.17% | registered: [ICANN monthly registry report](https://www.icann.org/sites/default/files/mrr/shop/shop-transactions-202608-en.csv), 2026-08-31 | 11,443 | 45 | 11,440 |
-| 14 | .fr | 4,850,398 | 1.14% | registered: [the registry's published list](https://www.afnic.fr/produits-services/services-associes/donnees-partagees/), 2026-12-08 | 4,364 | 1 | 4,344 |
-| 15 | .au | 4,430,752 | 1.05% | registered: [auDA Registry Monthly Stats](https://files.auda.org.au/documents/Registry-Monthly-Stats-October-2026.pdf), 2026-10-31 | 9,734 | 18 | 9,734 |
-| 16 | .online | 4,096,740 | 0.97% | registered: [ICANN monthly registry report](https://www.icann.org/sites/default/files/mrr/online/online-transactions-202608-en.csv), 2026-08-31 | 10,655 | 271 | 10,569 |
-| 17 | .in | 4,000,000 | 0.94% | registered: [NIXI](https://nixi.in/), 2026-07-28 | 3,565 | 6 | 3,194 |
-| 18 | .ca | 3,734,708 | 0.88% | registered: [CIRA](https://www.cira.ca/en/), 2026-12-06 | 2,252 | 0 | 2,100 |
-| 19 | .it | 3,711,933 | 0.88% | registered: [CENTR](https://stats.centr.org/datatable/download/47?file=--.csv&format=csv&sort_column=registered&sort_direction=desc), 2026-12-01 | 1,372 | 41 | 1,249 |
-| 20 | .eu | 3,699,813 | 0.87% | registered: [EURid statistics](https://api.eurid.eu/statistics/total_registrations/), 2026-12-08 | 1,587 | 0 | 1,587 |
-| 21 | .co | 3,457,090 | 0.82% | bulksearch.domains | 6,868 | 255 | 4,783 |
-| 22 | .cc | 2,977,037 | 0.70% | bulksearch.domains | 6,378 | 29 | 5,906 |
-| 23 | .pl | 2,789,988 | 0.66% | registered: [NASK statistics](https://www.dns.pl/api/stats/adomenypl/day/60), 2026-12-07 | 2,139 | 3 | 1,916 |
-| 24 | .ch | 2,708,459 | 0.64% | registered: [CENTR](https://stats.centr.org/datatable/download/47?file=--.csv&format=csv&sort_column=registered&sort_direction=desc), 2026-12-01 | 1,552 | 5 | 1,230 |
-| 25 | .store | 2,340,256 | 0.55% | registered: [ICANN monthly registry report](https://www.icann.org/sites/default/files/mrr/store/store-transactions-202608-en.csv), 2026-08-31 | 5,767 | 217 | 5,729 |
-| 26 | .es | 2,295,424 | 0.54% | registered: [CENTR](https://stats.centr.org/datatable/download/47?file=--.csv&format=csv&sort_column=registered&sort_direction=desc), 2026-12-01 | 1,055 | 0 | 1,055 |
-| 27 | .site | 2,216,821 | 0.52% | registered: [ICANN monthly registry report](https://www.icann.org/sites/default/files/mrr/site/site-transactions-202608-en.csv), 2026-08-31 | 5,563 | 291 | 5,553 |
-| 28 | .vip | 2,067,422 | 0.49% | registered: [ICANN monthly registry report](https://www.icann.org/sites/default/files/mrr/vip/vip-transactions-202608-en.csv), 2026-08-31 | 3,072 | 158 | 3,063 |
-| 29 | .app | 2,014,921 | 0.48% | bulksearch.domains | 6,082 | 26 | 6,053 |
-| 30 | .jp | 1,920,778 | 0.45% | registered: [JPRS statistics](https://jprs.co.jp/en/stat/), 2026-12-01 | 877 | 0 | 734 |
-| 31 | .ir | 1,883,997 | 0.44% | registered: [IRNIC statistics](https://api.nic.ir/api/v1/report/domain/), 2026-12-08 | 1,974 | 0 | 1,974 |
-| 32 | .us | 1,858,827 | 0.44% | registered: [NTIA usTLD monthly report](https://www.about.us/doc/resources/monthly_reports/year_2026/202607_US_Monthly_Report_July2026_FNL.pdf), 2026-07-31 | 1,164 | 42 | 1,061 |
-| 33 | .id | 1,772,265 | 0.42% | registered: [PANDI statistics](https://pandi.id/api/v1/domain-statistics/legacy/stats), 2026-12-08 | 3,681 | 0 | 3,297 |
-| 34 | .be | 1,723,065 | 0.41% | registered: [DNS Belgium statistics](https://www.dnsbelgium.be/api/statistics), 2026-12-08 | 642 | 0 | 642 |
-| 35 | .cz | 1,638,137 | 0.39% | registered: [CZ.NIC statistics](https://stats.nic.cz/fred_domains_live_latest?zone=eq.cz), 2026-12-08 | 791 | 0 | 437 |
-| 36 | .at | 1,562,513 | 0.37% | registered: [nic.at statistics](https://www.nic.at/de/wissenswertes/statistiken-und-studien), 2026-12-08 | 266 | 0 | 262 |
-| 37 | .se | 1,535,190 | 0.36% | registered: [Internetstiftelsen statistics](https://internetstiftelsen.se/registrar-stats/se/activedomains90days.json), 2026-12-08 | 881 | 2 | 862 |
-| 38 | .ai | 1,496,661 | 0.35% | bulksearch.domains | 1,460 | 2 | 1,310 |
-| 39 | .mx | 1,488,142 | 0.35% | registered: [Registry .MX statistics](https://www.registry.mx/jsf/statistics/statistics_mx.jsf?lng=es), 2026-12-08 | 828 | 0 | 711 |
-| 40 | .io | 1,419,225 | 0.33% | bulksearch.domains | 1,254 | 0 | 1,223 |
-| 41 | .tr | 1,368,642 | 0.32% | registered: [TRABIS statistics](https://www.trabis.gov.tr/ozet), 2026-12-07 | 979 | 0 | 979 |
-| 42 | .biz | 1,357,905 | 0.32% | bulksearch.domains | 566 | 5 | 558 |
-| 43 | .dk | 1,313,861 | 0.31% | registered: [Punktum dk statistics](https://stats-gateway-service.punktum.dk/api/v1/stats/domain-counts-daily?order=year.asc,month.asc,day_in_month.asc), 2026-12-08 | 386 | 4 | 307 |
-| 44 | .za | 1,309,745 | 0.31% | bulksearch.domains | 1,141 | 0 | 932 |
-| 45 | .pro | 1,286,526 | 0.30% | registered: [ICANN monthly registry report](https://www.icann.org/sites/default/files/mrr/pro/pro-transactions-202608-en.csv), 2026-08-31 | 1,975 | 0 | 1,975 |
-| 46 | .sbs | 1,226,423 | 0.29% | registered: [ICANN monthly registry report](https://www.icann.org/sites/default/files/mrr/sbs/sbs-transactions-202608-en.csv), 2026-08-31 | 1,415 | 125 | 1,410 |
-| 47 | .lol | 1,216,062 | 0.29% | bulksearch.domains | 4,910 | 17 | 4,904 |
-| 48 | .bond | 1,214,320 | 0.29% | registered: [ICANN monthly registry report](https://www.icann.org/sites/default/files/mrr/bond/bond-transactions-202608-en.csv), 2026-08-31 | 736 | 1 | 735 |
-| 49 | .me | 1,209,816 | 0.29% | bulksearch.domains | 1,004 | 2 | 943 |
-| 50 | .kr | 1,137,825 | 0.27% | registered: [KISA statistics](https://krnic.kisa.or.kr/jsp/statboard/domain/reg/currentNation.jsp), 2026-12-06 | 1,043 | 20 | 966 |
+| 1 | .com | 173,084,576 | 40.80% | registered: [Verisign](https://www.verisign.com/zone-domain-counts/zone_counts.json), 2026-12-09 | 180,110 | 2,013 | 177,955 |
+| 2 | .cn | 20,768,082 | 4.90% | registered: [CNNIC 57th statistical report](https://www.cnnic.cn/n4/2026/0304/c88-11549.html), 2025-12-31 | 102,476 | 38 | 61,126 |
+| 3 | .de | 18,466,274 | 4.35% | registered: [CENTR](https://stats.centr.org/datatable/download/47?file=--.csv&format=csv&sort_column=registered&sort_direction=desc), 2026-12-01 | 6,394 | 1 | 6,394 |
+| 4 | .xyz | 12,804,712 | 3.02% | bulksearch.domains | 111,675 | 443 | 111,636 |
+| 5 | .org | 12,737,569 | 3.00% | registered: [ICANN monthly registry report](https://www.icann.org/sites/default/files/mrr/org/org-transactions-202608-en.csv), 2026-08-31 | 9,309 | 135 | 9,179 |
+| 6 | .net | 12,729,411 | 3.00% | registered: [Verisign](https://www.verisign.com/zone-domain-counts/zone_counts.json), 2026-12-09 | 9,167 | 292 | 9,024 |
+| 7 | .uk | 10,961,001 | 2.58% | registered: [CENTR](https://stats.centr.org/datatable/download/47?file=--.csv&format=csv&sort_column=registered&sort_direction=desc), 2026-12-01 | 8,387 | 0 | 7,229 |
+| 8 | .top | 7,186,031 | 1.69% | registered: [ICANN monthly registry report](https://www.icann.org/sites/default/files/mrr/top/top-transactions-202608-en.csv), 2026-08-31 | 25,259 | 101 | 25,215 |
+| 9 | .nl | 6,269,239 | 1.48% | registered: [SIDN statistics](https://stats.sidnlabs.nl/data/registration-hist.json), 2026-12-08 | 2,725 | 1 | 2,299 |
+| 10 | .ru | 6,229,809 | 1.47% | registered: [Coordination Center statistics](https://cctld.ru/), 2026-12-09 | 4,901 | 0 | 4,692 |
+| 11 | .br | 6,185,793 | 1.46% | registered: [Registro.br statistics](https://registro.br/nicstats.json), 2026-12-09 | 7,661 | 3 | 5,945 |
+| 12 | .info | 5,568,119 | 1.31% | registered: [ICANN monthly registry report](https://www.icann.org/sites/default/files/mrr/info/info-transactions-202608-en.csv), 2026-08-31 | 4,090 | 237 | 4,087 |
+| 13 | .shop | 4,955,686 | 1.17% | registered: [ICANN monthly registry report](https://www.icann.org/sites/default/files/mrr/shop/shop-transactions-202608-en.csv), 2026-08-31 | 13,030 | 16 | 13,027 |
+| 14 | .fr | 4,854,661 | 1.14% | registered: [the registry's published list](https://www.afnic.fr/produits-services/services-associes/donnees-partagees/), 2026-12-09 | 4,404 | 0 | 4,382 |
+| 15 | .au | 4,430,752 | 1.04% | registered: [auDA Registry Monthly Stats](https://files.auda.org.au/documents/Registry-Monthly-Stats-October-2026.pdf), 2026-10-31 | 14,643 | 11 | 14,642 |
+| 16 | .online | 4,096,740 | 0.97% | registered: [ICANN monthly registry report](https://www.icann.org/sites/default/files/mrr/online/online-transactions-202608-en.csv), 2026-08-31 | 20,593 | 382 | 20,494 |
+| 17 | .in | 4,000,000 | 0.94% | registered: [NIXI](https://nixi.in/), 2026-07-28 | 3,782 | 6 | 3,388 |
+| 18 | .ca | 3,734,708 | 0.88% | registered: [CIRA](https://www.cira.ca/en/), 2026-12-06 | 2,488 | 0 | 2,325 |
+| 19 | .it | 3,711,933 | 0.87% | registered: [CENTR](https://stats.centr.org/datatable/download/47?file=--.csv&format=csv&sort_column=registered&sort_direction=desc), 2026-12-01 | 1,408 | 52 | 1,258 |
+| 20 | .eu | 3,699,816 | 0.87% | registered: [EURid statistics](https://api.eurid.eu/statistics/total_registrations/), 2026-12-09 | 1,711 | 0 | 1,711 |
+| 21 | .co | 3,462,451 | 0.82% | bulksearch.domains | 6,851 | 1,495 | 5,408 |
+| 22 | .cc | 2,983,583 | 0.70% | bulksearch.domains | 6,631 | 85 | 6,319 |
+| 23 | .pl | 2,791,066 | 0.66% | registered: [NASK statistics](https://www.dns.pl/api/stats/adomenypl/day/60), 2026-12-08 | 2,317 | 2 | 1,944 |
+| 24 | .ch | 2,708,459 | 0.64% | registered: [CENTR](https://stats.centr.org/datatable/download/47?file=--.csv&format=csv&sort_column=registered&sort_direction=desc), 2026-12-01 | 1,443 | 1 | 1,182 |
+| 25 | .store | 2,340,256 | 0.55% | registered: [ICANN monthly registry report](https://www.icann.org/sites/default/files/mrr/store/store-transactions-202608-en.csv), 2026-08-31 | 6,356 | 287 | 6,313 |
+| 26 | .es | 2,295,424 | 0.54% | registered: [CENTR](https://stats.centr.org/datatable/download/47?file=--.csv&format=csv&sort_column=registered&sort_direction=desc), 2026-12-01 | 1,228 | 0 | 1,228 |
+| 27 | .site | 2,216,821 | 0.52% | registered: [ICANN monthly registry report](https://www.icann.org/sites/default/files/mrr/site/site-transactions-202608-en.csv), 2026-08-31 | 5,551 | 559 | 5,506 |
+| 28 | .vip | 2,068,784 | 0.49% | bulksearch.domains | 3,627 | 166 | 3,621 |
+| 29 | .app | 2,020,412 | 0.48% | bulksearch.domains | 5,528 | 39 | 5,513 |
+| 30 | .jp | 1,920,778 | 0.45% | registered: [JPRS statistics](https://jprs.co.jp/en/stat/), 2026-12-01 | 1,023 | 0 | 705 |
+| 31 | .ir | 1,885,075 | 0.44% | registered: [IRNIC statistics](https://api.nic.ir/api/v1/report/domain/), 2026-12-09 | 2,006 | 0 | 2,006 |
+| 32 | .us | 1,858,827 | 0.44% | registered: [NTIA usTLD monthly report](https://www.about.us/doc/resources/monthly_reports/year_2026/202607_US_Monthly_Report_July2026_FNL.pdf), 2026-07-31 | 1,257 | 35 | 1,154 |
+| 33 | .id | 1,774,255 | 0.42% | registered: [PANDI statistics](https://pandi.id/api/v1/domain-statistics/legacy/stats), 2026-12-09 | 3,731 | 0 | 3,440 |
+| 34 | .be | 1,723,496 | 0.41% | registered: [DNS Belgium statistics](https://www.dnsbelgium.be/api/statistics), 2026-12-09 | 662 | 0 | 662 |
+| 35 | .cz | 1,638,579 | 0.39% | registered: [CZ.NIC statistics](https://stats.nic.cz/fred_domains_live_latest?zone=eq.cz), 2026-12-09 | 722 | 0 | 415 |
+| 36 | .at | 1,562,643 | 0.37% | registered: [nic.at statistics](https://www.nic.at/de/wissenswertes/statistiken-und-studien), 2026-12-09 | 307 | 0 | 254 |
+| 37 | .se | 1,535,716 | 0.36% | registered: [Internetstiftelsen statistics](https://internetstiftelsen.se/registrar-stats/se/activedomains90days.json), 2026-12-09 | 1,100 | 3 | 1,073 |
+| 38 | .ai | 1,497,968 | 0.35% | bulksearch.domains | 1,308 | 0 | 1,206 |
+| 39 | .mx | 1,488,656 | 0.35% | registered: [Registry .MX statistics](https://www.registry.mx/jsf/statistics/statistics_mx.jsf?lng=es), 2026-12-09 | 1,187 | 0 | 721 |
+| 40 | .io | 1,420,527 | 0.33% | bulksearch.domains | 1,302 | 0 | 1,250 |
+| 41 | .tr | 1,368,877 | 0.32% | registered: [TRABIS statistics](https://www.trabis.gov.tr/ozet), 2026-12-08 | 2,085 | 0 | 2,085 |
+| 42 | .biz | 1,358,642 | 0.32% | bulksearch.domains | 747 | 10 | 740 |
+| 43 | .dk | 1,314,682 | 0.31% | registered: [Punktum dk statistics](https://stats-gateway-service.punktum.dk/api/v1/stats/domain-counts-daily?order=year.asc,month.asc,day_in_month.asc), 2026-12-09 | 673 | 0 | 604 |
+| 44 | .za | 1,311,356 | 0.31% | bulksearch.domains | 1,611 | 0 | 914 |
+| 45 | .pro | 1,286,526 | 0.30% | registered: [ICANN monthly registry report](https://www.icann.org/sites/default/files/mrr/pro/pro-transactions-202608-en.csv), 2026-08-31 | 1,282 | 19 | 1,280 |
+| 46 | .sbs | 1,226,423 | 0.29% | registered: [ICANN monthly registry report](https://www.icann.org/sites/default/files/mrr/sbs/sbs-transactions-202608-en.csv), 2026-08-31 | 6,687 | 196 | 6,680 |
+| 47 | .lol | 1,223,763 | 0.29% | bulksearch.domains | 7,728 | 27 | 7,724 |
+| 48 | .bond | 1,214,320 | 0.29% | registered: [ICANN monthly registry report](https://www.icann.org/sites/default/files/mrr/bond/bond-transactions-202608-en.csv), 2026-08-31 | 703 | 12 | 700 |
+| 49 | .me | 1,210,729 | 0.29% | bulksearch.domains | 962 | 49 | 898 |
+| 50 | .kr | 1,137,825 | 0.27% | registered: [KISA statistics](https://krnic.kisa.or.kr/jsp/statboard/domain/reg/currentNation.jsp), 2026-12-06 | 1,867 | 31 | 1,005 |
 
 ## Files
 
