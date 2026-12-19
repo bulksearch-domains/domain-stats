@@ -16,13 +16,13 @@ https://bulksearch.domains (see [Licence](#licence)).
 ## 2026-12-18
 
 **427,561,420** registered domain names across 1,432 extensions.
-724,386 names were added, 13,433 dropped and 722,803 newly registered that day.
+724,386 names were added, 13,125 dropped and 722,803 newly registered that day.
 
 The 50 largest extensions by count (every extension is in the files):
 
 | Rank | Extension | Count | Share | Count from | Added | Dropped | Newly registered |
 |---:|---|---:|---:|---|---:|---:|---:|
-| 1 | .com | 173,658,985 | 40.62% | registered: [Verisign](https://www.verisign.com/zone-domain-counts/zone_counts.json), 2026-12-19 | 143,287 | 1,080 | 142,863 |
+| 1 | .com | 173,658,985 | 40.62% | registered: [Verisign](https://www.verisign.com/zone-domain-counts/zone_counts.json), 2026-12-19 | 143,287 | 788 | 142,863 |
 | 2 | .cn | 20,768,082 | 4.86% | registered: [CNNIC 57th statistical report](https://www.cnnic.cn/n4/2026/0304/c88-11549.html), 2025-12-31 | 109,098 | 9 | 109,050 |
 | 3 | .de | 18,466,274 | 4.32% | registered: [CENTR](https://stats.centr.org/datatable/download/47?file=--.csv&format=csv&sort_column=registered&sort_direction=desc), 2026-12-01 | 5,248 | 0 | 5,248 |
 | 4 | .xyz | 13,811,940 | 3.23% | bulksearch.domains | 6,914 | 0 | 6,887 |
