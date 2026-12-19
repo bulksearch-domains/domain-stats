@@ -1,5 +1,5 @@
 tld,count
-all,427541671
+all,427561420
 aaa,4
 aarp,5
 abb,36
@@ -74,7 +74,7 @@ as,17315
 asda,2
 asia,875371
 associates,4167
-at,1565186
+at,1565507
 athleta,2
 attorney,4970
 au,4452780
@@ -90,7 +90,7 @@ aw,718
 aws,127
 ax,4767
 axa,78
-az,55037
+az,55039
 azure,86
 ba,37371
 baby,128203
@@ -115,7 +115,7 @@ bbva,14
 bcg,3
 bcn,4
 bd,45243
-be,1727324
+be,1727529
 beats,6
 beauty,94132
 beer,189169
@@ -162,7 +162,7 @@ boston,4439
 bot,27369
 boutique,21035
 box,2661
-br,6219759
+br,6223135
 bradesco,226
 bridgestone,77
 broadway,333
@@ -295,7 +295,7 @@ cx,22570
 cy,26922
 cymru,8996
 cyou,726309
-cz,1642758
+cz,1643019
 dad,4194
 dance,9090
 data,4
@@ -331,10 +331,10 @@ discover,102
 dish,5
 diy,8229
 dj,5260
-dk,1317392
+dk,1317630
 dm,701
 dnp,4
-do,47818
+do,47852
 docs,3
 doctor,8841
 dog,19162
@@ -356,7 +356,7 @@ eco,9893
 edeka,127
 edu,7228
 education,31380
-ee,213665
+ee,213752
 eg,7558
 email,130988
 emerck,11
@@ -373,7 +373,7 @@ es,2295424
 esq,2523
 estate,11957
 et,10474
-eu,3704134
+eu,3704590
 eurovision,6
 eus,16955
 events,39334
@@ -456,7 +456,7 @@ gay,20983
 gbiz,1
 gd,4251
 gdn,8756
-ge,81989
+ge,82045
 gea,26
 gent,4062
 genting,9
@@ -551,7 +551,7 @@ how,4129
 hr,148893
 hsbc,12
 ht,3517
-hu,987579
+hu,987861
 hughes,3
 hyatt,24
 hyundai,15
@@ -559,8 +559,8 @@ ibm,5
 icbc,1
 ice,15
 icu,690317
-id,1848963
-ie,358884
+id,1854131
+ie,358948
 ieee,7
 ifm,83
 ikano,30
@@ -587,9 +587,9 @@ investments,7996
 io,1433733
 ipiranga,44
 iq,8087
-ir,1894052
+ir,1896972
 irish,5137
-is,106377
+is,106429
 ismaili,35
 ist,8020
 istanbul,4957
@@ -701,7 +701,7 @@ lpl,1
 lplfinancial,1
 lr,409
 ls,2225
-lt,269722
+lt,269685
 ltd,121305
 ltda,597
 lu,124725
@@ -786,7 +786,7 @@ museum,1184
 music,28092
 mv,6258
 mw,3578
-mx,1491998
+mx,1492393
 my,597430
 mz,11582
 na,5640
@@ -820,8 +820,8 @@ nikon,2
 ninja,24838
 nissan,8
 nissay,2
-nl,6279025
-no,909640
+nl,6280383
+no,909954
 nokia,5
 norton,2
 now,31105
@@ -832,7 +832,7 @@ nr,243
 nra,127
 nrw,21491
 ntt,15
-nu,202784
+nu,202751
 nyc,62226
 nz,799179
 obi,2
@@ -869,7 +869,7 @@ parts,8152
 party,31347
 pay,1104
 pccw,2
-pe,163310
+pe,163484
 pet,22235
 pf,1761
 pfizer,152
@@ -893,7 +893,7 @@ pink,7482
 pioneer,31
 pizza,11031
 pk,168692
-pl,2800042
+pl,2800220
 place,11399
 play,6
 playstation,5
@@ -923,7 +923,7 @@ protection,116
 pru,76
 prudential,66
 ps,10095
-pt,484677
+pt,485044
 pub,19731
 pw,109588
 pwc,4
@@ -969,16 +969,16 @@ rocks,57180
 rodeo,3322
 rogers,5
 room,2
-rs,177535
+rs,177565
 rsvp,3228
-ru,6218973
+ru,6219810
 rugby,820
 ruhr,4425
 run,140856
 rw,9323
 rwe,5
 ryukyu,646
-sa,101773
+sa,101900
 saarland,3800
 safe,2
 safety,2
@@ -1009,7 +1009,7 @@ schwarz,829
 science,12745
 scot,13634
 sd,2962
-se,1538991
+se,1538983
 search,1
 seat,794
 secure,2
@@ -1035,7 +1035,7 @@ shop,4955686
 shopping,8226
 shouji,1
 show,21449
-si,516776
+si,517149
 silk,2
 sina,2
 singles,3247
@@ -1124,7 +1124,7 @@ tennis,2115
 teva,95
 tf,4426
 tg,3469
-th,91836
+th,91838
 thd,1
 theater,1574
 theatre,181
@@ -1155,7 +1155,7 @@ tours,13918
 town,8713
 toyota,285
 toys,5800
-tr,1376015
+tr,1377612
 trade,34050
 trading,5830
 training,23735
@@ -1173,7 +1173,7 @@ tv,394737
 tvs,5
 tw,489408
 tz,40900
-ua,458723
+ua,458882
 ubank,2
 ubs,3
 ug,10217
@@ -1185,7 +1185,7 @@ uol,61
 ups,2
 us,1858827
 uy,113175
-uz,188956
+uz,189214
 va,412
 vacations,5167
 vana,50
@@ -1288,7 +1288,7 @@ xn--80aqecdr1a,5
 xn--80asehdb,2146
 xn--80aswg,1535
 xn--8y0a063a,3
-xn--90a3ac,2871
+xn--90a3ac,2870
 xn--90ae,1821
 xn--90ais,15710
 xn--9dbq2a,1029
@@ -1373,11 +1373,11 @@ xn--node,227
 xn--nqv7f,1555
 xn--nqv7fs00ema,1
 xn--nyqy26a,27
-xn--o3cw4h,39499
+xn--o3cw4h,39498
 xn--ogbpf8fl,39
 xn--otu796d,66
 xn--p1acf,18261
-xn--p1ai,806132
+xn--p1ai,806270
 xn--pgbs0dh,524
 xn--pssy2u,2
 xn--q7ce6a,58
